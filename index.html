@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Fortune: Escape del Casino</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background-color: #000;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Pantalla de Inicio / Overlay */
+        #overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, #1a1a2e 0%, #020205 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-align: center;
+            z-index: 20;
+            border: 4px solid #00ffff;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            font-size: 60px;
+            color: #00ffff;
+            text-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff;
+            margin-bottom: 10px;
+            letter-spacing: 5px;
+        }
+
+        .credits {
+            font-size: 18px;
+            color: #ff00ff;
+            margin-bottom: 30px;
+            text-shadow: 0 0 10px #ff00ff;
+            line-height: 1.6;
+        }
+
+        .student-info {
+            background: rgba(0, 255, 255, 0.1);
+            padding: 15px 30px;
+            border-radius: 10px;
+            border: 1px solid #00ffff;
+            margin-bottom: 40px;
+        }
+
+        .student-info p {
+            margin: 5px 0;
+            font-weight: bold;
+            color: #fff;
+            letter-spacing: 1px;
+        }
+
+        #start-btn {
+            padding: 20px 50px;
+            font-size: 24px;
+            background: transparent;
+            color: #00ffff;
+            border: 2px solid #00ffff;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            font-weight: bold;
+            box-shadow: 0 0 15px #00ffff;
+        }
+
+        #start-btn:hover {
+            background: #00ffff;
+            color: #000;
+            box-shadow: 0 0 40px #00ffff;
+            transform: scale(1.1);
+        }
+
+        .instructions {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="overlay">
+        <h1>NEON FORTUNE</h1>
+        <p class="credits">ESCAPE DEL CASINO</p>
+
+        <div class="student-info">
+            <p>Islas Montiel José Sebastián - 23200849</p>
+            <p>Pérez Fernández Luis Raúl - 23200877</p>
+        </div>
+
+        <button id="start-btn">INICIAR MISIÓN</button>
+
+        <div class="instructions">
+            WASD: Moverse | SHIFT: Correr | ESPACIO: Saltar<br>
+            Recoge las 10 fichas antes de que se agote el tiempo.
+        </div>
+    </div>
+
+    <!-- Import Map para Three.js -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
